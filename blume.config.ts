@@ -10,6 +10,10 @@ export default defineConfig({
     base: "/harutaka-portfolio",
   },
 
+  markdown: {
+    externalLinks: true,
+  },
+
   ai: {
     openInChat: false,
   },
